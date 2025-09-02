@@ -1,0 +1,133 @@
+/* Common or shared styles */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex-grow: 1;
+    text-align: center;
+}
+header,
+footer,
+main {
+    padding: 2% 5%;
+}
+header,
+footer {
+    background-color: #1a0f0f;
+    font-weight: 600;
+}
+table {
+    width: 100%;
+    margin-top: 3%;
+}
+thead {
+    height: 45px;
+    color: #fff;
+    background-color: #1a0f0f;
+}
+tbody tr:nth-child(even) {
+    background-color: #dfd6d6;
+}
+tr td:last-child {
+    display: flex;
+    flex-direction: column;
+}
+tr td:last-child span {
+    cursor: pointer;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+button {
+    color: #fff;
+    min-width: 200px;
+    padding: 1% 0;
+    margin-bottom: 3%;
+    background-color: #1a0f0f;
+}
+.warning {
+    background-color: #f7a000;
+    font-weight: 600;
+    padding: 1% 2%;
+    margin-top: 1%;
+}
+td {
+    padding: 1%;
+    min-width: 150px;
+}
+tr td:first-child {
+    max-width: 600px;
+}
+td div {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    white-space: normal;
+}
+#projects-dashboard h1, 
+#tasks-dashboard h1 {
+    margin-bottom: 3%;
+}
+
+/* Header styles */
+header a {
+    color: #fff !important;
+    text-decoration: unset;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Footer styles */
+footer p {
+    color: #fff;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* Dashboard styles */
+#dashboard {
+    padding-top: 5%;
+}
+#dashboard section {
+    margin-top: 5%;
+}
+#dashboard a {
+    color: #fff;
+    text-decoration: unset;
+    font-weight: 600;
+}
+
+/* modal style */
+.modal-header {
+    display: block !important;
+    position: relative;
+}
+.modal-header .btn-close {
+    min-width: unset;
+    position: absolute;
+    top: 40%;
+    right: 5%;
+}
+.modal-footer {
+    display: none !important;
+}
+
+/* Form style */
+form label, 
+form input, 
+form textarea {
+    width: 100%;
+    display: block;
+    text-align: left;
+}
+form input {
+    margin-bottom: 2%;
+}
+form button {
+    margin-top: 3%;
+}
