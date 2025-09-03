@@ -27,16 +27,18 @@ Supports task creation, editing, deletion, drag-and-drop priority, and project-b
 
 ## Setup from Zip Folder
 
-1. **Extract the zip file** to your local server directory (e.g., `htdocs` or `www`).
+1. **Extract the zip file/ clone from git** to your local server directory (e.g., `htdocs` or `www`).
 
 2. **Open terminal/command prompt** inside the extracted folder.
 
 3. **Install dependencies** composer install
 
-4. **Create a database table and update the data on .env file**
-
+4. **Copy .env.example to .env & database details**
+   cp .env.example .env
+   php artisan key:generate
+   
 5. **Run migration** php artisan migrate
 
 6. **Serve the application** php artisan serve
 
-7. **Access the application** http://localhost:8000
+9. **Access the application** http://localhost:8000
